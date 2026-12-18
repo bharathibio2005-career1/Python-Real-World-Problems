@@ -1,0 +1,16 @@
+# Class and Static Methods
+
+class Employee:
+    company = "Google"
+
+    @classmethod
+    def show_company(cls):
+        print("Company:", cls.company)
+
+    @staticmethod
+    def calculate_bonus(salary):
+        bonus = salary * 0.10
+        print("Bonus:", bonus)
+
+Employee.show_company()
+Employee.calculate_bonus(25000)
