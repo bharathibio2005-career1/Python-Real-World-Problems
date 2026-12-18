@@ -1,0 +1,16 @@
+# Student Details
+
+name = "Bharathi"
+age = 20
+mark = 85.5
+is_passed = True
+
+print("Student Name:", name)
+print("Age:", age)
+print("Mark:", mark)
+print("Passed:", is_passed)
+
+print(type(name))
+print(type(age))
+print(type(mark))
+print(type(is_passed))
